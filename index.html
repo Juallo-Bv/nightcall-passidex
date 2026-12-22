@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>Passidex · Night Call</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="container header-inner">
+      <div class="brand-row">
+        <div class="brand">
+          <div class="taxi-lamp" aria-hidden="true"></div>
+          <div>
+            <h1>Passidex <span class="brand-sep">·</span> <span class="brand-sub">Night Call</span></h1>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Idioma / Language">
+            <button type="button" class="lang-btn is-active" id="lang-es" data-lang="es">ES</button>
+            <button type="button" class="lang-btn" id="lang-en" data-lang="en">EN</button>
+          </div>
+          <button type="button" class="btn" id="btn-export" data-i18n="export">Exportar</button>
+          <button type="button" class="btn" id="btn-import" data-i18n="import">Importar</button>
+          <input type="file" id="import-file" accept=".json,application/json" hidden />
+          <button type="button" class="btn btn-danger-ghost" id="btn-reset" data-i18n="reset">Reiniciar</button>
+        </div>
+      </div>
+
+      <section class="progress-deck" aria-label="Progreso global">
+        <div class="progress-stats">
+          <div class="stat-main">
+            <span class="pct-value" id="pct-value">0%</span>
+            <span class="stat-detail" id="entries-count">0 / 396 para logros (de 428 posibles)</span>
+            <span class="stat-divider" aria-hidden="true">·</span>
+            <span class="stat-detail" id="passengers-count">0 / 75 pasajeros completos (de 89)</span>
+          </div>
+
+          <div class="basis-toggle" role="group" aria-label="Base de cálculo del porcentaje">
+            <button type="button" class="basis-btn is-active" id="basis-base" data-basis="base">
+              <span data-i18n="basisBase">Logros</span> (<span id="basis-base-total">396</span>)
+            </button>
+            <button type="button" class="basis-btn" id="basis-game" data-basis="game">
+              <span data-i18n="basisGame">Total</span> (<span id="basis-game-total">428</span>)
+            </button>
+          </div>
+        </div>
+
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+          <div class="milestone-ticks" id="milestone-ticks" aria-hidden="true"></div>
+        </div>
+
+        <div class="milestones" id="milestones" aria-label="Logros de Steam del Passidex"></div>
+      </section>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div id="status-banner" class="banner" role="alert" hidden></div>
+
+    <section class="toolbar" aria-label="Controles de búsqueda y vista">
+      <div class="search-wrap">
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Buscar por nombre, número o texto de entrada..."
+          data-i18n-placeholder="searchPlaceholder"
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="filter-group" role="group" aria-label="Filtrar pasajeros">
+        <button type="button" class="pill is-active" data-filter="all" data-i18n="filterAll">Todos</button>
+        <button type="button" class="pill" data-filter="pending" data-i18n="filterPending">Pendientes</button>
+        <button type="button" class="pill" data-filter="complete" data-i18n="filterComplete">Completados</button>
+        <button type="button" class="pill" data-filter="notes" data-i18n="filterNotes">Con notas</button>
+        <button type="button" class="pill" data-filter="bug" data-i18n="filterBug">Posible bug</button>
+      </div>
+
+      <div class="view-group">
+        <button type="button" class="btn btn-sm is-active" id="view-grid" data-view="grid" data-i18n="viewGrid">Cuadrícula</button>
+        <button type="button" class="btn btn-sm" id="view-compact" data-view="compact" data-i18n="viewCompact">Compacta</button>
+        <button type="button" class="btn btn-sm" id="btn-expand-all" data-i18n="expandAll">Expandir</button>
+        <button type="button" class="btn btn-sm" id="btn-collapse-all" data-i18n="collapseAll">Colapsar</button>
+      </div>
+    </section>
+
+    <section id="passenger-list" class="passenger-grid" aria-live="polite"></section>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <p data-i18n="emptyState">No hay pasajeros que coincidan con tu búsqueda o filtro actual.</p>
+      <button type="button" class="btn" id="btn-clear-filters" data-i18n="clearFilters">Limpiar filtros</button>
+    </div>
+  </main>
+
+  <!-- Modal de confirmación -->
+  <div class="modal-backdrop" id="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="confirm-title" hidden>
+    <div class="modal-card modal-sm">
+      <h2 id="confirm-title" data-i18n="confirmDefaultTitle">Confirmar acción</h2>
+      <p id="confirm-message" class="modal-text"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn" id="confirm-cancel" data-i18n="cancel">Cancelar</button>
+        <button type="button" class="btn btn-danger" id="confirm-ok" data-i18n="confirm">Confirmar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

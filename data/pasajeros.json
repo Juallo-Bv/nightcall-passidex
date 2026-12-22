@@ -1,0 +1,1158 @@
+{
+  "meta": {
+    "totalEntradas": 428,
+    "totalLogros": 396,
+    "totalPasajeros": 89,
+    "totalPasajerosLogros": 75,
+    "logros": [
+      { "nombre": "Une étoile", "porcentaje": 2 },
+      { "nombre": "Deux étoiles", "porcentaje": 10 },
+      { "nombre": "Trois étoiles", "porcentaje": 25 },
+      { "nombre": "Quatre étoiles", "porcentaje": 50 },
+      { "nombre": "Cinq étoiles", "porcentaje": 75 },
+      { "nombre": "Le Chauffeur", "porcentaje": 98 }
+    ]
+  },
+  "pasajeros": [
+    {
+      "slug": "patricia-hossein",
+      "numero": "01",
+      "nombre": "Patricia Hossein",
+      "imagen": "images/patricia-hossein.webp",
+      "entradas": [
+        { "id": "patricia-hossein-01", "texto": "Ya conoces a Patricia.", "textoEn": "You have met Patricia.", "posibleBug": false },
+        { "id": "patricia-hossein-02", "texto": "Patricia te dio su número.", "textoEn": "Patricia gave you her number.", "posibleBug": false },
+        { "id": "patricia-hossein-03", "texto": "Tienes su número.", "textoEn": "You got her number.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "purva-rao",
+      "numero": "02",
+      "nombre": "Purva Rao",
+      "imagen": "images/purva-rao.webp",
+      "entradas": [
+        { "id": "purva-rao-01", "texto": "Ya conoces a Purva Rao.", "textoEn": "You have met Purva.", "posibleBug": false },
+        { "id": "purva-rao-02", "texto": "Purva habló de su futuro esposo.", "textoEn": "Purva talked about her husband-to-be.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "alaric-petitjean",
+      "numero": "03",
+      "nombre": "Alaric Petitjean",
+      "imagen": "images/alaric-petitjean.webp",
+      "entradas": [
+        { "id": "alaric-petitjean-01", "texto": "Ya conoces a Alaric.", "textoEn": "You have met Alaric.", "posibleBug": false },
+        { "id": "alaric-petitjean-02", "texto": "Pensaste en el momento en que conociste a Alaric.", "textoEn": "You thought about the time you met Alaric.", "posibleBug": true },
+        { "id": "alaric-petitjean-03", "texto": "Le contaste a Alaric sobre tu padre.", "textoEn": "You told Alaric about your father.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "jean-noel-ranier",
+      "numero": "04",
+      "nombre": "Jean-Noël Ranier",
+      "imagen": "images/jean-noel-ranier.webp",
+      "entradas": [
+        { "id": "jean-noel-ranier-01", "texto": "Ya conoces a Jean-Noël.", "textoEn": "You met Jean-Noël.", "posibleBug": false },
+        { "id": "jean-noel-ranier-02", "texto": "Te aprovechaste de Jean-Noël.", "textoEn": "You took advantage of Jean-Noël.", "posibleBug": false },
+        { "id": "jean-noel-ranier-03", "texto": "Volviste a ver a Jean-Noël. Estaba mejor.", "textoEn": "You saw Jean-Noël again. He was doing better.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "hugo-delanney",
+      "numero": "05",
+      "nombre": "Hugo Delanney",
+      "imagen": "images/hugo-delanney.webp",
+      "entradas": [
+        { "id": "hugo-delanney-01", "texto": "Ya conoces a Hugo.", "textoEn": "You met Hugo.", "posibleBug": false },
+        { "id": "hugo-delanney-02", "texto": "Le has dado ánimos a Hugo.", "textoEn": "You cheered Hugo up.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "esmeralda-pham",
+      "numero": "06",
+      "nombre": "Esmeralda Pham",
+      "imagen": "images/esmeralda-pham.webp",
+      "entradas": [
+        { "id": "esmeralda-pham-01", "texto": "Has conocido a Esmeralda.", "textoEn": "You met Esmeralda.", "posibleBug": false },
+        { "id": "esmeralda-pham-02", "texto": "Le mentiste a Esmeralda.", "textoEn": "You lied to Esmeralda.", "posibleBug": false },
+        { "id": "esmeralda-pham-03", "texto": "Dijiste algo realmente desagradable.", "textoEn": "You said something really nasty.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "salim-wadyan",
+      "numero": "07",
+      "nombre": "Salim Wadyan",
+      "imagen": "images/salim-wadyan.webp",
+      "entradas": [
+        { "id": "salim-wadyan-01", "texto": "Ya conoces a Salim.", "textoEn": "You met Salim.", "posibleBug": false },
+        { "id": "salim-wadyan-02", "texto": "No dijiste nada.", "textoEn": "You didn't say anything.", "posibleBug": false },
+        { "id": "salim-wadyan-03", "texto": "Robaste sus documentos.", "textoEn": "You stole his documents.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "vincent-bourrelier",
+      "numero": "08",
+      "nombre": "Vincent Bourrelier",
+      "imagen": "images/vincent-bourrelier.webp",
+      "entradas": [
+        { "id": "vincent-bourrelier-01", "texto": "Ya conoces a Vincent.", "textoEn": "You met Vincent.", "posibleBug": false },
+        { "id": "vincent-bourrelier-02", "texto": "No dijiste nada.", "textoEn": "You didn't say anything.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "ludwig",
+      "numero": "09",
+      "nombre": "Ludwig",
+      "imagen": "images/ludwig.webp",
+      "entradas": [
+        { "id": "ludwig-01", "texto": "Has conocido a Ludwig.", "textoEn": "You met Ludwig.", "posibleBug": false },
+        { "id": "ludwig-02", "texto": "Volviste a ver a Ludwig.", "textoEn": "You met Ludwig again.", "posibleBug": false },
+        { "id": "ludwig-03", "texto": "Ya has escuchado todas sus historias.", "textoEn": "You've heard all of his stories.", "posibleBug": false },
+        { "id": "ludwig-04", "texto": "Ludwig te ayudó con tu investigación.", "textoEn": "Ludwig helped you with your investigation.", "posibleBug": true },
+        { "id": "ludwig-05", "texto": "Ahora ya sabes quién es Guy Môquet.", "textoEn": "Now you know who Guy Môquet is.", "posibleBug": false },
+        { "id": "ludwig-06", "texto": "Ahora ya sabes que existen zoológicos humanos.", "textoEn": "Now you know human zoos existed.", "posibleBug": false },
+        { "id": "ludwig-07", "texto": "Ahora ya sabes quién es Little Louis.", "textoEn": "Now you know who Little Louis is.", "posibleBug": false },
+        { "id": "ludwig-08", "texto": "Ahora ya sabes que un presidente francés falleció en el Palacio del Elíseo.", "textoEn": "Now you know a French president died at the Élysée Palace.", "posibleBug": false },
+        { "id": "ludwig-09", "texto": "Ahora ya sabes qué es el garum.", "textoEn": "Now you know what garum is.", "posibleBug": false },
+        { "id": "ludwig-10", "texto": "Ahora ya sabes lo que pasó en la rue des Rosiers.", "textoEn": "Now you know what happened on the rue des Rosiers.", "posibleBug": false },
+        { "id": "ludwig-11", "texto": "Ahora ya sabes de dónde viene este fantasma.", "textoEn": "Now you know where this ghost comes from.", "posibleBug": false },
+        { "id": "ludwig-12", "texto": "Ahora ya sabes lo que pasó en la rue des Marmousiers.", "textoEn": "Now you know what happened on the rue des Marmousiers.", "posibleBug": false },
+        { "id": "ludwig-13", "texto": "Ludwig te ayudó con tu investigación.", "textoEn": "Ludwig helped you with your investigation.", "posibleBug": false },
+        { "id": "ludwig-14", "texto": "Recordaste el momento en que conociste a Ludwig.", "textoEn": "You thought about the time you met Ludwig.", "posibleBug": true }
+      ]
+    },
+    {
+      "slug": "camille-rivier-antoine-parmentier",
+      "numero": "10",
+      "nombre": "Camille Rivier & Antoine Parmentier",
+      "imagen": "images/camille-rivier-antoine-parmentier.webp",
+      "entradas": [
+        { "id": "camille-rivier-antoine-parmentier-01", "texto": "Ya conoces a Camille y Antoine.", "textoEn": "You met Camille and Antoine.", "posibleBug": false },
+        { "id": "camille-rivier-antoine-parmentier-02", "texto": "Hiciste que Camille y Antoine se sintieran incómodos.", "textoEn": "You made Camille and Antoine feel uncomfortable.", "posibleBug": false },
+        { "id": "camille-rivier-antoine-parmentier-03", "texto": "Te llevabas bien con Camille y Antoine.", "textoEn": "You got along well with Camille and Antoine.", "posibleBug": true }
+      ]
+    },
+    {
+      "slug": "ariane-pham",
+      "numero": "11",
+      "nombre": "Ariane Pham",
+      "imagen": "images/ariane-pham.webp",
+      "entradas": [
+        { "id": "ariane-pham-01", "texto": "Ya conoces a Ariane.", "textoEn": "You met Ariane.", "posibleBug": false },
+        { "id": "ariane-pham-02", "texto": "Mantuviste la calma el mayor tiempo posible.", "textoEn": "You stayed calm for as long as possible.", "posibleBug": false },
+        { "id": "ariane-pham-03", "texto": "Te saltaste un semáforo en rojo por Ariane.", "textoEn": "You ran a red light for Ariane.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "christophe-lerien",
+      "numero": "12",
+      "nombre": "Christophe Lerien",
+      "imagen": "images/christophe-lerien.webp",
+      "entradas": [
+        { "id": "christophe-lerien-01", "texto": "Ya conoces a Christophe.", "textoEn": "You met Christophe.", "posibleBug": false },
+        { "id": "christophe-lerien-02", "texto": "Lo confesaste.", "textoEn": "You confessed.", "posibleBug": false },
+        { "id": "christophe-lerien-03", "texto": "Descubriste su secreto.", "textoEn": "You found out his secret.", "posibleBug": false },
+        { "id": "christophe-lerien-04", "texto": "Descubriste su otro secreto.", "textoEn": "You found out his other secret.", "posibleBug": false },
+        { "id": "christophe-lerien-05", "texto": "Ayudaste a Christophe.", "textoEn": "You helped Christophe.", "posibleBug": false },
+        { "id": "christophe-lerien-06", "texto": "Pensaste en el momento en que conociste a Christophe.", "textoEn": "You thought about the time you met Christophe.", "posibleBug": true }
+      ]
+    },
+    {
+      "slug": "leia-graja",
+      "numero": "13",
+      "nombre": "Leïa Graja",
+      "imagen": "images/leia-graja.webp",
+      "entradas": [
+        { "id": "leia-graja-01", "texto": "Ya conoces a Leïa.", "textoEn": "You met Leïa.", "posibleBug": false },
+        { "id": "leia-graja-02", "texto": "Ya has escuchado todas sus historias.", "textoEn": "You've heard all of her stories.", "posibleBug": false },
+        { "id": "leia-graja-03", "texto": "Le contaste a Leïa sobre Ludwig.", "textoEn": "You told Leïa about Ludwig.", "posibleBug": false },
+        { "id": "leia-graja-04", "texto": "Le contaste a Leïa sobre Crouky.", "textoEn": "You told Leïa about Crouky.", "posibleBug": false },
+        { "id": "leia-graja-05", "texto": "Le contaste a Leïa sobre Fragonard.", "textoEn": "You told Leïa about Fragonard.", "posibleBug": false },
+        { "id": "leia-graja-06", "texto": "¡No hay gente!", "textoEn": "No people!", "posibleBug": false },
+        { "id": "leia-graja-07", "texto": "Le presentaste a Leïa el jazz etíope.", "textoEn": "You introduced Leïa to Ethiopian jazz.", "posibleBug": false },
+        { "id": "leia-graja-08", "texto": "Le contaste a Leïa sobre la película japonesa que viste en el hospital.", "textoEn": "You told Leïa about the Japanese movie you watched at the hospital.", "posibleBug": false },
+        { "id": "leia-graja-09", "texto": "Compartiste un recuerdo de la infancia con Leïa.", "textoEn": "You shared a childhood memory with Leïa.", "posibleBug": false },
+        { "id": "leia-graja-10", "texto": "Pensaste en el momento en que conociste a Leïa.", "textoEn": "You thought about the time you met Leïa.", "posibleBug": true }
+      ]
+    },
+    {
+      "slug": "paul-marie-fragonard",
+      "numero": "14",
+      "nombre": "Paul-Marie Fragonard",
+      "imagen": "images/paul-marie-fragonard.webp",
+      "entradas": [
+        { "id": "paul-marie-fragonard-01", "texto": "Has conocido a Fragonard.", "textoEn": "You met Fragonard.", "posibleBug": false },
+        { "id": "paul-marie-fragonard-02", "texto": "Ya has escuchado todas sus historias.", "textoEn": "You've heard all of his stories.", "posibleBug": false },
+        { "id": "paul-marie-fragonard-03", "texto": "A veces sí que lloras.", "textoEn": "Sometimes you do cry.", "posibleBug": false },
+        { "id": "paul-marie-fragonard-04", "texto": "Fragonard te habló de un asesino en serie.", "textoEn": "Fragonard told you about a serial killer.", "posibleBug": false },
+        { "id": "paul-marie-fragonard-05", "texto": "Fragonard admitió haber vomitado.", "textoEn": "Fragonard admitted he threw up.", "posibleBug": false },
+        { "id": "paul-marie-fragonard-06", "texto": "Fragonard te contó sobre la situación de los rehenes en una tienda de artículos eróticos.", "textoEn": "Fragonard told you about the hostage situation in a sex shop.", "posibleBug": false },
+        { "id": "paul-marie-fragonard-07", "texto": "Fragonard cazó un tigre.", "textoEn": "Fragonard hunted a tiger.", "posibleBug": false },
+        { "id": "paul-marie-fragonard-08", "texto": "Fragonard estaba casado con una jueza.", "textoEn": "Fragonard was married to a judge.", "posibleBug": false },
+        { "id": "paul-marie-fragonard-09", "texto": "Le mentiste a Fragonard.", "textoEn": "You lied to Fragonard.", "posibleBug": false },
+        { "id": "paul-marie-fragonard-10", "texto": "Fragonard te habló de una de sus compañeras de trabajo.", "textoEn": "Fragonard told you about one of his coworkers.", "posibleBug": false },
+        { "id": "paul-marie-fragonard-11", "texto": "Fragonard te contó sobre el robo en la joyería.", "textoEn": "Fragonard told you about the jewelry store robbery.", "posibleBug": false },
+        { "id": "paul-marie-fragonard-12", "texto": "Fragonard te habló de la escena de un crimen.", "textoEn": "Fragonard told you about a crime scene.", "posibleBug": false },
+        { "id": "paul-marie-fragonard-13", "texto": "Encontraste el arma homicida.", "textoEn": "You found the murder weapon.", "posibleBug": false },
+        { "id": "paul-marie-fragonard-14", "texto": "Pensaste en el momento en que conociste a Fragonard.", "textoEn": "You thought about the time you met Fragonard.", "posibleBug": true }
+      ]
+    },
+    {
+      "slug": "alicia-clefs",
+      "numero": "15",
+      "nombre": "Alicia Clefs",
+      "imagen": "images/alicia-clefs.webp",
+      "entradas": [
+        { "id": "alicia-clefs-01", "texto": "Ya conoces a Alicia.", "textoEn": "You met Alicia.", "posibleBug": false },
+        { "id": "alicia-clefs-02", "texto": "Has escuchado todos sus poemas.", "textoEn": "You've heard all of her poems.", "posibleBug": false },
+        { "id": "alicia-clefs-03", "texto": "Alicia te enseñó qué es un billabong.", "textoEn": "Alicia taught you what a billabong is.", "posibleBug": false },
+        { "id": "alicia-clefs-04", "texto": "Alicia terminó su poema 'Billabong'.", "textoEn": "Alicia finished her poem 'Billabong'.", "posibleBug": false },
+        { "id": "alicia-clefs-05", "texto": "Alicia terminó su poema 'Trufa'.", "textoEn": "Alicia finished her poem 'Truffle'.", "posibleBug": false },
+        { "id": "alicia-clefs-06", "texto": "Alicia terminó su poema 'Frágil'.", "textoEn": "Alicia finished her poem 'Fragile'.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "gerard-peticourt",
+      "numero": "16",
+      "nombre": "Gérard Peticourt",
+      "imagen": "images/gerard-peticourt.webp",
+      "entradas": [
+        { "id": "gerard-peticourt-01", "texto": "Ya conoces a Gérard.", "textoEn": "You met Gérard.", "posibleBug": false },
+        { "id": "gerard-peticourt-02", "texto": "Le mentiste a Gérard.", "textoEn": "You lied to Gérard.", "posibleBug": false },
+        { "id": "gerard-peticourt-03", "texto": "Fuiste sincero con Gérard.", "textoEn": "You were honest with Gérard.", "posibleBug": false },
+        { "id": "gerard-peticourt-04", "texto": "Estuviste de acuerdo con Gérard: si la ciudad no lo quiere, no se hará.", "textoEn": "You agreed with Gérard: if the city doesn't want it, it won't happen.", "posibleBug": false },
+        { "id": "gerard-peticourt-05", "texto": "Pensaste en el momento en que conociste a Gérard.", "textoEn": "You thought about the time you met Gérard.", "posibleBug": true }
+      ]
+    },
+    {
+      "slug": "grace-ndogo",
+      "numero": "17",
+      "nombre": "Grace Ndogo",
+      "imagen": "images/grace-ndogo.webp",
+      "entradas": [
+        { "id": "grace-ndogo-01", "texto": "Has conocido a Grace.", "textoEn": "You met Grace.", "posibleBug": false },
+        { "id": "grace-ndogo-02", "texto": "Ayudaste a Grace a colgar el teléfono.", "textoEn": "You helped Grace hang up the phone.", "posibleBug": true },
+        { "id": "grace-ndogo-03", "texto": "Grace te habló de la 'Lakmé' de Delibes.", "textoEn": "Grace told you about Delibes' 'Lakmé'.", "posibleBug": false },
+        { "id": "grace-ndogo-04", "texto": "Grace admitió que quería ser bailarina.", "textoEn": "Grace admitted she wanted to be a dancer.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "francois-de-la-neree",
+      "numero": "18",
+      "nombre": "François de la Nérée",
+      "imagen": "images/francois-de-la-neree.webp",
+      "entradas": [
+        { "id": "francois-de-la-neree-01", "texto": "Ya conoces a François.", "textoEn": "You met François.", "posibleBug": false },
+        { "id": "francois-de-la-neree-02", "texto": "Has escuchado todas sus crónicas.", "textoEn": "You've heard all of his columns.", "posibleBug": false },
+        { "id": "francois-de-la-neree-03", "texto": "Le devolviste cierto juego a François.", "textoEn": "You gave a certain game back to François.", "posibleBug": false },
+        { "id": "francois-de-la-neree-04", "texto": "François escribió un libro titulado 'Francia en sumisión'.", "textoEn": "François wrote a book titled 'France in Submission'.", "posibleBug": false },
+        { "id": "francois-de-la-neree-05", "texto": "François escribió un libro titulado 'Soy monárquico, ¿y qué?'.", "textoEn": "François wrote a book titled 'I'm a Monarchist, So What?'.", "posibleBug": false },
+        { "id": "francois-de-la-neree-06", "texto": "Optaste por ignorar los comentarios de François sobre internet.", "textoEn": "You chose to ignore François' comments about the internet.", "posibleBug": false },
+        { "id": "francois-de-la-neree-07", "texto": "Optaste por ignorar los comentarios de François sobre el sistema judicial.", "textoEn": "You chose to ignore François' comments about the justice system.", "posibleBug": false },
+        { "id": "francois-de-la-neree-08", "texto": "Optaste por ignorar los comentarios de François sobre las huelgas.", "textoEn": "You chose to ignore François' comments about strikes.", "posibleBug": false },
+        { "id": "francois-de-la-neree-09", "texto": "Seguiste a François hasta una pizzería Pizza Pizza en Nueva York.", "textoEn": "You followed François to a Pizza Pizza pizzeria in New York.", "posibleBug": false },
+        { "id": "francois-de-la-neree-10", "texto": "Te enfrentaste a François.", "textoEn": "You stood up to François.", "posibleBug": false },
+        { "id": "francois-de-la-neree-11", "texto": "Decidiste ignorar a François.", "textoEn": "You chose to ignore François.", "posibleBug": false },
+        { "id": "francois-de-la-neree-12", "texto": "Crees que los coches eléctricos son buenos para el medio ambiente.", "textoEn": "You think electric cars are good for the environment.", "posibleBug": false },
+        { "id": "francois-de-la-neree-13", "texto": "Optaste por ignorar los comentarios de François sobre las redes sociales.", "textoEn": "You chose to ignore François' comments about social media.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "herve-graillou",
+      "numero": "19",
+      "nombre": "Hervé Graillou",
+      "imagen": "images/herve-graillou.webp",
+      "entradas": [
+        { "id": "herve-graillou-01", "texto": "Ya conoces a Hervé.", "textoEn": "You met Hervé.", "posibleBug": false },
+        { "id": "herve-graillou-02", "texto": "Hervé te ayudó con tu investigación.", "textoEn": "Hervé helped you with your investigation.", "posibleBug": false },
+        { "id": "herve-graillou-03", "texto": "Descubriste que Hervé estuvo casado una vez.", "textoEn": "You learned that Hervé was married once.", "posibleBug": false },
+        { "id": "herve-graillou-04", "texto": "Descubriste cómo Hervé obtuvo su cicatriz.", "textoEn": "You found out how Hervé got his scar.", "posibleBug": false },
+        { "id": "herve-graillou-05", "texto": "Pensaste en el momento en que conociste a Hervé.", "textoEn": "You thought about the time you met Hervé.", "posibleBug": true }
+      ]
+    },
+    {
+      "slug": "jacquie-elisabeth",
+      "numero": "20",
+      "nombre": "Jacquie Elisabeth",
+      "imagen": "images/jacquie-elisabeth.webp",
+      "entradas": [
+        { "id": "jacquie-elisabeth-01", "texto": "Ya conoces a Jacquie.", "textoEn": "You met Jacquie.", "posibleBug": false },
+        { "id": "jacquie-elisabeth-02", "texto": "Jacquie te ayudó con tu investigación.", "textoEn": "Jacquie helped you with your investigation.", "posibleBug": false },
+        { "id": "jacquie-elisabeth-03", "texto": "Le contaste a Jacquie sobre tu primera vez.", "textoEn": "You told Jacquie about your first time.", "posibleBug": false },
+        { "id": "jacquie-elisabeth-04", "texto": "No querías contarle a Jacquie sobre tu primera vez.", "textoEn": "You didn't want to tell Jacquie about your first time.", "posibleBug": true },
+        { "id": "jacquie-elisabeth-05", "texto": "Jacquie te habló de su vecino.", "textoEn": "Jacquie told you about her neighbor.", "posibleBug": false },
+        { "id": "jacquie-elisabeth-06", "texto": "Jacquie te contó su sueño.", "textoEn": "Jacquie told you about her dream.", "posibleBug": false },
+        { "id": "jacquie-elisabeth-07", "texto": "Jacquie te habló de su cliente, que es político.", "textoEn": "Jacquie told you about her client, who is a politician.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "carlo-cerutti",
+      "numero": "21",
+      "nombre": "Carlo Cerutti",
+      "imagen": "images/carlo-cerutti.webp",
+      "entradas": [
+        { "id": "carlo-cerutti-01", "texto": "Ya conoces a Carlo.", "textoEn": "You met Carlo.", "posibleBug": false },
+        { "id": "carlo-cerutti-02", "texto": "Ayudaste a Carlo a mentirle a su esposa.", "textoEn": "You helped Carlo lie to his wife.", "posibleBug": false },
+        { "id": "carlo-cerutti-03", "texto": "Te negaste a ayudar a Carlo.", "textoEn": "You refused to help Carlo.", "posibleBug": false },
+        { "id": "carlo-cerutti-04", "texto": "Ayudaste a Carlo a construir la mentira perfecta.", "textoEn": "You helped Carlo build the perfect lie.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "claudia-campos",
+      "numero": "22",
+      "nombre": "Claudia Campos",
+      "imagen": "images/claudia-campos.webp",
+      "entradas": [
+        { "id": "claudia-campos-01", "texto": "Ya conoces a Claudia.", "textoEn": "You met Claudia.", "posibleBug": false },
+        { "id": "claudia-campos-02", "texto": "Pensaste en el momento en que conociste a Claudia.", "textoEn": "You thought about the time you met Claudia.", "posibleBug": true },
+        { "id": "claudia-campos-03", "texto": "Encantaste a Claudia.", "textoEn": "You charmed Claudia.", "posibleBug": false },
+        { "id": "claudia-campos-04", "texto": "Claudia te contó sobre el golpe militar.", "textoEn": "Claudia told you about the military coup.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "apollonie-girardeau",
+      "numero": "23",
+      "nombre": "Apollonie Girardeau",
+      "imagen": "images/apollonie-girardeau.webp",
+      "entradas": [
+        { "id": "apollonie-girardeau-01", "texto": "Ya conoces a Apollonie.", "textoEn": "You met Apollonie.", "posibleBug": false },
+        { "id": "apollonie-girardeau-02", "texto": "Llevaste a Apollonie hasta Furiosa.", "textoEn": "You drove Apollonie to Furiosa.", "posibleBug": true },
+        { "id": "apollonie-girardeau-03", "texto": "Llevaste a Apollonie a Napo.", "textoEn": "You drove Apollonie to Napo.", "posibleBug": false },
+        { "id": "apollonie-girardeau-04", "texto": "Llevaste a Apollonie hasta Soliles.", "textoEn": "You drove Apollonie to Soliles.", "posibleBug": false },
+        { "id": "apollonie-girardeau-05", "texto": "Llevaste a Apollonie a Carter.", "textoEn": "You drove Apollonie to Carter.", "posibleBug": false },
+        { "id": "apollonie-girardeau-06", "texto": "Llevaste a Apollonie hasta Belvédère.", "textoEn": "You drove Apollonie to Belvédère.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "alice-hyoga-ricottier",
+      "numero": "24",
+      "nombre": "Alice & Hyoga Ricottier",
+      "imagen": "images/alice-hyoga-ricottier.webp",
+      "entradas": [
+        { "id": "alice-hyoga-ricottier-01", "texto": "Ya conoces a Alice y a Hyoga.", "textoEn": "You met Alice and Hyoga.", "posibleBug": false },
+        { "id": "alice-hyoga-ricottier-02", "texto": "Te enfrentaste a Alice.", "textoEn": "You stood up to Alice.", "posibleBug": false },
+        { "id": "alice-hyoga-ricottier-03", "texto": "Jugaste con Hyoga.", "textoEn": "You played with Hyoga.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "ade-bekhti",
+      "numero": "25",
+      "nombre": "Ade Bekhti",
+      "imagen": "images/ade-bekhti.webp",
+      "entradas": [
+        { "id": "ade-bekhti-01", "texto": "Ya conoces a Ade.", "textoEn": "You met Ade.", "posibleBug": false },
+        { "id": "ade-bekhti-02", "texto": "Ade sacó a la Suma Sacerdotisa, el Diablo, la Torre y el Juicio.", "textoEn": "Ade drew the High Priestess, the Devil, the Tower, and Judgement.", "posibleBug": false },
+        { "id": "ade-bekhti-03", "texto": "Ade dejó pasteles de cuerno de gacela.", "textoEn": "Ade left behind gazelle horn pastries.", "posibleBug": false },
+        { "id": "ade-bekhti-04", "texto": "Ade sacó las cartas del Juicio, la Rueda de la Fortuna, la Fuerza y el Emperador.", "textoEn": "Ade drew Judgement, the Wheel of Fortune, Strength, and the Emperor.", "posibleBug": false },
+        { "id": "ade-bekhti-05", "texto": "No le contaste a Ade lo de tu hermano.", "textoEn": "You didn't tell Ade about your brother.", "posibleBug": false },
+        { "id": "ade-bekhti-06", "texto": "Ade sacó a la Sacerdotisa, la Emperatriz, el Sol y la Luna.", "textoEn": "Ade drew the High Priestess, the Empress, the Sun, and the Moon.", "posibleBug": false },
+        { "id": "ade-bekhti-07", "texto": "Ade sacó el Carro, el Diablo, el Mago y el Loco.", "textoEn": "Ade drew the Chariot, the Devil, the Magician, and the Fool.", "posibleBug": false },
+        { "id": "ade-bekhti-08", "texto": "Tú iniciaste la conversación.", "textoEn": "You started the conversation.", "posibleBug": false },
+        { "id": "ade-bekhti-09", "texto": "Ade sacó el Juicio y el Ermitaño.", "textoEn": "Ade drew Judgement and the Hermit.", "posibleBug": false },
+        { "id": "ade-bekhti-10", "texto": "Ade sacó a la Emperatriz y al Ahorcado.", "textoEn": "Ade drew the Empress and the Hanged Man.", "posibleBug": false },
+        { "id": "ade-bekhti-11", "texto": "Ade sacó el Sol.", "textoEn": "Ade drew the Sun.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "ultra-skaterz",
+      "numero": "26",
+      "nombre": "Ultra Skaterz",
+      "imagen": "images/ultra-skaterz.webp",
+      "entradas": [
+        { "id": "ultra-skaterz-01", "texto": "Ya conoces a los Ultra Skaterz.", "textoEn": "You met the Ultra Skaterz.", "posibleBug": false },
+        { "id": "ultra-skaterz-02", "texto": "No ayudaste a los Ultra Skaterz.", "textoEn": "You didn't help the Ultra Skaterz.", "posibleBug": false },
+        { "id": "ultra-skaterz-03", "texto": "Encontraste a Ultra Yellow frente al hotel.", "textoEn": "You found Ultra Yellow in front of the hotel.", "posibleBug": false },
+        { "id": "ultra-skaterz-04", "texto": "Encontraste a Ultra Yellow en Furiosa.", "textoEn": "You found Ultra Yellow at Furiosa.", "posibleBug": false },
+        { "id": "ultra-skaterz-05", "texto": "Encontraste a Ultra Yellow en el parque.", "textoEn": "You found Ultra Yellow at the park.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "lucie-bataz-emilie-prince",
+      "numero": "27",
+      "nombre": "Lucie Bataz & Émilie Prince",
+      "imagen": "images/lucie-bataz-emilie-prince.webp",
+      "entradas": [
+        { "id": "lucie-bataz-emilie-prince-01", "texto": "Ya conoces a Lucie y Émilie.", "textoEn": "You met Lucie and Émilie.", "posibleBug": false },
+        { "id": "lucie-bataz-emilie-prince-02", "texto": "Te volviste a encontrar con Lucie y Émilie.", "textoEn": "You met Lucie and Émilie again.", "posibleBug": false },
+        { "id": "lucie-bataz-emilie-prince-03", "texto": "Llevaste a Lucie y a Émilie en coche por tercera vez.", "textoEn": "You drove Lucie and Émilie for a third time.", "posibleBug": false },
+        { "id": "lucie-bataz-emilie-prince-04", "texto": "Aceptaste considerar la propuesta de Lucie y Émilie.", "textoEn": "You agreed to consider Lucie and Émilie's proposal.", "posibleBug": false },
+        { "id": "lucie-bataz-emilie-prince-05", "texto": "Aceptaste ayudar a Lucie y Émilie.", "textoEn": "You agreed to help Lucie and Émilie.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "carolina-jerreau",
+      "numero": "28",
+      "nombre": "Carolina Jerreau",
+      "imagen": "images/carolina-jerreau.webp",
+      "entradas": [
+        { "id": "carolina-jerreau-01", "texto": "Ya conoces a Carolina.", "textoEn": "You met Carolina.", "posibleBug": false },
+        { "id": "carolina-jerreau-02", "texto": "Aceptaste la oferta de Carolina.", "textoEn": "You accepted Carolina's offer.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "jerome-praud",
+      "numero": "29",
+      "nombre": "Jérôme Praud",
+      "imagen": "images/jerome-praud.webp",
+      "entradas": [
+        { "id": "jerome-praud-01", "texto": "Ya conoces a Jérôme.", "textoEn": "You met Jérôme.", "posibleBug": false },
+        { "id": "jerome-praud-02", "texto": "Te has vuelto a encontrar con Jérôme.", "textoEn": "You met Jérôme again.", "posibleBug": false },
+        { "id": "jerome-praud-03", "texto": "Llevaste a Jérôme en coche por tercera vez.", "textoEn": "You drove Jérôme for a third time.", "posibleBug": false },
+        { "id": "jerome-praud-04", "texto": "No querías saber qué era la triquiasis.", "textoEn": "You didn't want to know what trichiasis was.", "posibleBug": false },
+        { "id": "jerome-praud-05", "texto": "Por desgracia, descubriste qué era la triquiasis.", "textoEn": "Unfortunately, you found out what trichiasis was.", "posibleBug": false },
+        { "id": "jerome-praud-06", "texto": "Jérôme parecía saber mucho sobre las carreras de Fórmula 1.", "textoEn": "Jérôme seemed to know a lot about Formula 1 racing.", "posibleBug": false },
+        { "id": "jerome-praud-07", "texto": "Eras demasiado curioso.", "textoEn": "You were too curious.", "posibleBug": false },
+        { "id": "jerome-praud-08", "texto": "Intentaste evitar que Jérôme hiciera alguna tontería.", "textoEn": "You tried to stop Jérôme from doing something stupid.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "peter-dj-watson-covelo",
+      "numero": "30",
+      "nombre": "Peter \"DJ Watson\" Covelo",
+      "imagen": "images/peter-dj-watson-covelo.webp",
+      "entradas": [
+        { "id": "peter-dj-watson-covelo-01", "texto": "Ya conoces a Peter.", "textoEn": "You met Peter.", "posibleBug": false },
+        { "id": "peter-dj-watson-covelo-02", "texto": "Te quedaste dormido.", "textoEn": "You fell asleep.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "geraldine-zemmour",
+      "numero": "31",
+      "nombre": "Géraldine Zemmour",
+      "imagen": "images/geraldine-zemmour.webp",
+      "entradas": [
+        { "id": "geraldine-zemmour-01", "texto": "Ya conoces a Géraldine.", "textoEn": "You met Géraldine.", "posibleBug": false },
+        { "id": "geraldine-zemmour-02", "texto": "No recogiste a Anita.", "textoEn": "You didn't pick up Anita.", "posibleBug": false },
+        { "id": "geraldine-zemmour-03", "texto": "Le agradas a Géraldine.", "textoEn": "Géraldine liked you.", "posibleBug": false },
+        { "id": "geraldine-zemmour-04", "texto": "Espiaste a Géraldine.", "textoEn": "You spied on Géraldine.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "anita-ventimiglia",
+      "numero": "32",
+      "nombre": "Anita Ventimiglia",
+      "imagen": "images/anita-ventimiglia.webp",
+      "entradas": [
+        { "id": "anita-ventimiglia-01", "texto": "Ya conoces a Anita.", "textoEn": "You met Anita.", "posibleBug": false },
+        { "id": "anita-ventimiglia-02", "texto": "No recogiste a Géraldine.", "textoEn": "You didn't pick up Géraldine.", "posibleBug": false },
+        { "id": "anita-ventimiglia-03", "texto": "Elegiste no decir nada...", "textoEn": "You chose not to say anything...", "posibleBug": false },
+        { "id": "anita-ventimiglia-04", "texto": "Te pasaste de la raya con Anita.", "textoEn": "You crossed the line with Anita.", "posibleBug": false },
+        { "id": "anita-ventimiglia-05", "texto": "Estuviste perfecto con Anita.", "textoEn": "You were perfect with Anita.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "chiara-yamane",
+      "numero": "33",
+      "nombre": "Chiara Yamane",
+      "imagen": "images/chiara-yamane.webp",
+      "entradas": [
+        { "id": "chiara-yamane-01", "texto": "Ya conoces a Chiara.", "textoEn": "You met Chiara.", "posibleBug": false },
+        { "id": "chiara-yamane-02", "texto": "Le prestaste atención a Chiara.", "textoEn": "You paid attention to Chiara.", "posibleBug": false },
+        { "id": "chiara-yamane-03", "texto": "Chiara te dio hambre.", "textoEn": "Chiara made you hungry.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "phil-bourgeois",
+      "numero": "34",
+      "nombre": "Phil Bourgeois",
+      "imagen": "images/phil-bourgeois.webp",
+      "entradas": [
+        { "id": "phil-bourgeois-01", "texto": "Ya conoces a Phil.", "textoEn": "You met Phil.", "posibleBug": false },
+        { "id": "phil-bourgeois-02", "texto": "Fuiste sincero con Phil.", "textoEn": "You were honest with Phil.", "posibleBug": false },
+        { "id": "phil-bourgeois-03", "texto": "Ignoraste a Phil.", "textoEn": "You ignored Phil.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "sylvie-sylvain-patrux",
+      "numero": "35",
+      "nombre": "Sylvie & Sylvain Patrux",
+      "imagen": "images/sylvie-sylvain-patrux.webp",
+      "entradas": [
+        { "id": "sylvie-sylvain-patrux-01", "texto": "Ya conoces a Sylvain y Sylvie.", "textoEn": "You met Sylvain and Sylvie.", "posibleBug": false },
+        { "id": "sylvie-sylvain-patrux-02", "texto": "Escuchaste a Sylvie.", "textoEn": "You listened to Sylvie.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "sean-christie",
+      "numero": "36",
+      "nombre": "Sean Christie",
+      "imagen": "images/sean-christie.webp",
+      "entradas": [
+        { "id": "sean-christie-01", "texto": "Ya conoces a Sean.", "textoEn": "You met Sean.", "posibleBug": false },
+        { "id": "sean-christie-02", "texto": "Fuiste sincero con Sean.", "textoEn": "You were honest with Sean.", "posibleBug": false },
+        { "id": "sean-christie-03", "texto": "Ayudaste a Sean.", "textoEn": "You helped Sean.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "shinji-kurumada",
+      "numero": "37",
+      "nombre": "Shinji Kurumada",
+      "imagen": "images/shinji-kurumada.webp",
+      "entradas": [
+        { "id": "shinji-kurumada-01", "texto": "Has conocido a Shinji.", "textoEn": "You met Shinji.", "posibleBug": false },
+        { "id": "shinji-kurumada-02", "texto": "Pensaste en el momento en que conociste a Shinji.", "textoEn": "You thought about the time you met Shinji.", "posibleBug": true }
+      ]
+    },
+    {
+      "slug": "crouky",
+      "numero": "38",
+      "nombre": "Crouky",
+      "imagen": "images/crouky.webp",
+      "entradas": [
+        { "id": "crouky-01", "texto": "Ya conoces a Crouky.", "textoEn": "You met Crouky.", "posibleBug": false },
+        { "id": "crouky-02", "texto": "Llevaste a Crouky en coche hasta la estación de Saint-Lazare.", "textoEn": "You drove Crouky to Saint-Lazare station.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "francine-gayard",
+      "numero": "39",
+      "nombre": "Francine Gayard",
+      "imagen": "images/francine-gayard.webp",
+      "entradas": [
+        { "id": "francine-gayard-01", "texto": "Ya conoces a Francine.", "textoEn": "You met Francine.", "posibleBug": false },
+        { "id": "francine-gayard-02", "texto": "Le dijiste a Francine la verdad sobre su gato.", "textoEn": "You told Francine the truth about her cat.", "posibleBug": false },
+        { "id": "francine-gayard-03", "texto": "No le dijiste la verdad a Francine sobre su gato.", "textoEn": "You didn't tell Francine the truth about her cat.", "posibleBug": false },
+        { "id": "francine-gayard-04", "texto": "Le rompiste el corazón a Francine.", "textoEn": "You broke Francine's heart.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "djenabou-henri",
+      "numero": "40",
+      "nombre": "Djenabou Henri",
+      "imagen": "images/djenabou-henri.webp",
+      "entradas": [
+        { "id": "djenabou-henri-01", "texto": "Ya conoces a Djena.", "textoEn": "You met Djena.", "posibleBug": false },
+        { "id": "djenabou-henri-02", "texto": "Hiciste enojar a Djena.", "textoEn": "You made Djena angry.", "posibleBug": false },
+        { "id": "djenabou-henri-03", "texto": "Djena se disculpó por haberte informado sobre la muerte de su paciente.", "textoEn": "Djena apologized for telling you about her patient's death.", "posibleBug": false },
+        { "id": "djenabou-henri-04", "texto": "Pensaste en el momento en que conociste a Djena.", "textoEn": "You thought about the time you met Djena.", "posibleBug": true }
+      ]
+    },
+    {
+      "slug": "jonas-piersson",
+      "numero": "41",
+      "nombre": "Jonas Piersson",
+      "imagen": "images/jonas-piersson.webp",
+      "entradas": [
+        { "id": "jonas-piersson-01", "texto": "Ya conoces a Jonas.", "textoEn": "You met Jonas.", "posibleBug": false },
+        { "id": "jonas-piersson-02", "texto": "Entendiste que Jonas era programador.", "textoEn": "You understood that Jonas was a programmer.", "posibleBug": false },
+        { "id": "jonas-piersson-03", "texto": "Fuiste sincero con Jonas sobre tus creencias.", "textoEn": "You were honest with Jonas about your beliefs.", "posibleBug": false },
+        { "id": "jonas-piersson-04", "texto": "Pensaste en el momento en que conociste a Jonas.", "textoEn": "You thought about the time you met Jonas.", "posibleBug": true }
+      ]
+    },
+    {
+      "slug": "christophe-clairouin",
+      "numero": "42",
+      "nombre": "Christophe Clairouin",
+      "imagen": "images/christophe-clairouin.webp",
+      "entradas": [
+        { "id": "christophe-clairouin-01", "texto": "Ya conoces a Chris.", "textoEn": "You met Chris.", "posibleBug": false },
+        { "id": "christophe-clairouin-02", "texto": "Echaste a Chris de tu taxi.", "textoEn": "You kicked Chris out of your cab.", "posibleBug": false },
+        { "id": "christophe-clairouin-03", "texto": "A pesar de todo, llevaste a Chris a casa de Carolina.", "textoEn": "Despite everything, you drove Chris to Carolina's place.", "posibleBug": false },
+        { "id": "christophe-clairouin-04", "texto": "A pesar de todo, llevaste a Chris adonde tenía que ir.", "textoEn": "Despite everything, you drove Chris where he needed to go.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "veronique-peuchat",
+      "numero": "43",
+      "nombre": "Véronique Peuchat",
+      "imagen": "images/veronique-peuchat.webp",
+      "entradas": [
+        { "id": "veronique-peuchat-01", "texto": "Ya conoces a Véronique.", "textoEn": "You met Véronique.", "posibleBug": false },
+        { "id": "veronique-peuchat-02", "texto": "No dijiste nada durante el viaje.", "textoEn": "You didn't say anything during the ride.", "posibleBug": false },
+        { "id": "veronique-peuchat-03", "texto": "Véronique recibió una respuesta negativa durante su viaje.", "textoEn": "Véronique got a negative answer during her ride.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "shohreh-prevert",
+      "numero": "44",
+      "nombre": "Shohreh Prévert",
+      "imagen": "images/shohreh-prevert.webp",
+      "entradas": [
+        { "id": "shohreh-prevert-01", "texto": "Has conocido a Shohreh.", "textoEn": "You met Shohreh.", "posibleBug": false },
+        { "id": "shohreh-prevert-02", "texto": "No oíste nada en la emisora fantasma de Shohreh.", "textoEn": "You didn't hear anything on Shohreh's ghost station.", "posibleBug": false },
+        { "id": "shohreh-prevert-03", "texto": "Escuchaste algo en la estación fantasma de Shohreh.", "textoEn": "You heard something on Shohreh's ghost station.", "posibleBug": false },
+        { "id": "shohreh-prevert-04", "texto": "Te enteraste de que Shohreh ganó la medalla Fields.", "textoEn": "You learned that Shohreh won the Fields Medal.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "amelie-franconi",
+      "numero": "45",
+      "nombre": "Amélie Franconi",
+      "imagen": "images/amelie-franconi.webp",
+      "entradas": [
+        { "id": "amelie-franconi-01", "texto": "Ya conoces a Amélie.", "textoEn": "You met Amélie.", "posibleBug": false },
+        { "id": "amelie-franconi-02", "texto": "Ni siquiera miraste a Amélie al comienzo del viaje.", "textoEn": "You didn't even look at Amélie at the start of the ride.", "posibleBug": false },
+        { "id": "amelie-franconi-03", "texto": "Le mentiste a Amélie.", "textoEn": "You lied to Amélie.", "posibleBug": false },
+        { "id": "amelie-franconi-04", "texto": "Fuiste sincero con Amélie.", "textoEn": "You were honest with Amélie.", "posibleBug": false },
+        { "id": "amelie-franconi-05", "texto": "Decidiste no responder a las preguntas de Amélie.", "textoEn": "You chose not to answer Amélie's questions.", "posibleBug": false },
+        { "id": "amelie-franconi-06", "texto": "Amélie te ayudó con tu investigación.", "textoEn": "Amélie helped you with your investigation.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "leonie-bremieux",
+      "numero": "46",
+      "nombre": "Léonie Brémieux",
+      "imagen": "images/leonie-bremieux.webp",
+      "entradas": [
+        { "id": "leonie-bremieux-01", "texto": "Ya conoces a Léonie.", "textoEn": "You met Léonie.", "posibleBug": false },
+        { "id": "leonie-bremieux-02", "texto": "No dijiste nada durante el viaje de Léonie.", "textoEn": "You didn't say anything during Léonie's ride.", "posibleBug": false },
+        { "id": "leonie-bremieux-03", "texto": "Léonie no necesita tu lástima.", "textoEn": "Léonie doesn't need your pity.", "posibleBug": false },
+        { "id": "leonie-bremieux-04", "texto": "Dejaste ver que te aburría el tema de la tesis de Léonie.", "textoEn": "You let on that Léonie's thesis topic bored you.", "posibleBug": false },
+        { "id": "leonie-bremieux-05", "texto": "Le pusiste música clásica a Léonie.", "textoEn": "You played classical music for Léonie.", "posibleBug": false },
+        { "id": "leonie-bremieux-06", "texto": "Le pusiste jazz a Léonie.", "textoEn": "You played jazz for Léonie.", "posibleBug": false },
+        { "id": "leonie-bremieux-07", "texto": "Le pusiste música rock a Léonie.", "textoEn": "You played rock music for Léonie.", "posibleBug": false },
+        { "id": "leonie-bremieux-08", "texto": "Le pusiste tribal house a Léonie... y le encantó.", "textoEn": "You played tribal house for Léonie... and she loved it.", "posibleBug": false },
+        { "id": "leonie-bremieux-09", "texto": "Léonie apreció mucho tu actitud.", "textoEn": "Léonie really appreciated your attitude.", "posibleBug": false },
+        { "id": "leonie-bremieux-10", "texto": "Has escuchado una de las mejores canciones de los 80.", "textoEn": "You listened to one of the best songs of the 80s.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "childeric-de-prahan",
+      "numero": "47",
+      "nombre": "Childéric de Prahan",
+      "imagen": "images/childeric-de-prahan.webp",
+      "entradas": [
+        { "id": "childeric-de-prahan-01", "texto": "Ya conoces a Childéric.", "textoEn": "You met Childéric.", "posibleBug": false },
+        { "id": "childeric-de-prahan-02", "texto": "Hiciste todo lo posible por seguirle el juego a Childéric.", "textoEn": "You did your best to play along with Childéric.", "posibleBug": false },
+        { "id": "childeric-de-prahan-03", "texto": "Recordaste la existencia de Gravias.", "textoEn": "You remembered the existence of Gravias.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "camille-antoine",
+      "numero": "48",
+      "nombre": "Camille Antoine",
+      "imagen": "images/camille-antoine.webp",
+      "entradas": [
+        { "id": "camille-antoine-01", "texto": "Ya conoces a Camille.", "textoEn": "You met Camille.", "posibleBug": false },
+        { "id": "camille-antoine-02", "texto": "Las cosas no fueron muy bien al principio con Camille...", "textoEn": "Things didn't go very well at first with Camille...", "posibleBug": false },
+        { "id": "camille-antoine-03", "texto": "...y tampoco terminaron muy bien.", "textoEn": "...and they didn't end very well either.", "posibleBug": false },
+        { "id": "camille-antoine-04", "texto": "Fuiste lo más paciente posible con Camille.", "textoEn": "You were as patient as possible with Camille.", "posibleBug": false },
+        { "id": "camille-antoine-05", "texto": "Escuchaste la propuesta de Camille.", "textoEn": "You listened to Camille's proposal.", "posibleBug": false },
+        { "id": "camille-antoine-06", "texto": "Insultaste a Camille.", "textoEn": "You insulted Camille.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "ludivine-grangier",
+      "numero": "49",
+      "nombre": "Ludivine Grangier",
+      "imagen": "images/ludivine-grangier.webp",
+      "entradas": [
+        { "id": "ludivine-grangier-01", "texto": "Has conocido a Ludivine.", "textoEn": "You met Ludivine.", "posibleBug": false },
+        { "id": "ludivine-grangier-02", "texto": "Las cosas no fueron muy bien al principio con Ludivine...", "textoEn": "Things didn't go very well at first with Ludivine...", "posibleBug": false },
+        { "id": "ludivine-grangier-03", "texto": "...pero al final todo salió bien.", "textoEn": "...but in the end everything turned out fine.", "posibleBug": false },
+        { "id": "ludivine-grangier-04", "texto": "Interrumpiste mucho a Ludivine.", "textoEn": "You interrupted Ludivine a lot.", "posibleBug": true },
+        { "id": "ludivine-grangier-05", "texto": "Le confesaste a Ludivine que eras una de las víctimas del asesino.", "textoEn": "You confessed to Ludivine that you were one of the killer's victims.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "julian-paz",
+      "numero": "50",
+      "nombre": "Julian Paz",
+      "imagen": "images/julian-paz.webp",
+      "entradas": [
+        { "id": "julian-paz-01", "texto": "Ya conoces a Julian.", "textoEn": "You met Julian.", "posibleBug": false },
+        { "id": "julian-paz-02", "texto": "Le pediste ayuda a Julian.", "textoEn": "You asked Julian for help.", "posibleBug": false },
+        { "id": "julian-paz-03", "texto": "Le dijiste la verdad a Julian.", "textoEn": "You told Julian the truth.", "posibleBug": false },
+        { "id": "julian-paz-04", "texto": "Decidiste mentirle a Julian.", "textoEn": "You chose to lie to Julian.", "posibleBug": false },
+        { "id": "julian-paz-05", "texto": "Recibiste documentos de Julian.", "textoEn": "You received documents from Julian.", "posibleBug": true }
+      ]
+    },
+    {
+      "slug": "kader-bergaoui",
+      "numero": "51",
+      "nombre": "Kader Bergaoui",
+      "imagen": "images/kader-bergaoui.webp",
+      "entradas": [
+        { "id": "kader-bergaoui-01", "texto": "Ya conoces a Kader.", "textoEn": "You met Kader.", "posibleBug": false },
+        { "id": "kader-bergaoui-02", "texto": "Kader te enseñó un insulto muy pintoresco.", "textoEn": "Kader taught you a very colorful insult.", "posibleBug": false },
+        { "id": "kader-bergaoui-03", "texto": "Kader te dijo que estaba saliendo con una policía.", "textoEn": "Kader told you he was dating a cop.", "posibleBug": true },
+        { "id": "kader-bergaoui-04", "texto": "Kader te dijo que estaba leyendo El Conde de Montecristo.", "textoEn": "Kader told you he was reading The Count of Monte Cristo.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "annabelle-robert",
+      "numero": "52",
+      "nombre": "Annabelle Robert",
+      "imagen": "images/annabelle-robert.webp",
+      "entradas": [
+        { "id": "annabelle-robert-01", "texto": "Ya conoces a Annabelle.", "textoEn": "You met Annabelle.", "posibleBug": false },
+        { "id": "annabelle-robert-02", "texto": "A Annabelle no le gustó tu forma de romper el hielo.", "textoEn": "Annabelle didn't like your icebreaker.", "posibleBug": false },
+        { "id": "annabelle-robert-03", "texto": "...y te lo hizo saber al final del recorrido.", "textoEn": "...and she let you know at the end of the ride.", "posibleBug": false },
+        { "id": "annabelle-robert-04", "texto": "Ayudaste a Annabelle a mantenerse entera.", "textoEn": "You helped Annabelle keep it together.", "posibleBug": false },
+        { "id": "annabelle-robert-05", "texto": "Annabelle hacía yoga.", "textoEn": "Annabelle did yoga.", "posibleBug": false },
+        { "id": "annabelle-robert-06", "texto": "Le pusiste a Annabelle la estación fantasma.", "textoEn": "You played the ghost station for Annabelle.", "posibleBug": false },
+        { "id": "annabelle-robert-07", "texto": "Annabelle te habló de la banda que le salvó la vida.", "textoEn": "Annabelle told you about the band that saved her life.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "agnes-bertrand",
+      "numero": "53",
+      "nombre": "Agnès Bertrand",
+      "imagen": "images/agnes-bertrand.webp",
+      "entradas": [
+        { "id": "agnes-bertrand-01", "texto": "Has conocido a Agnès.", "textoEn": "You met Agnès.", "posibleBug": false },
+        { "id": "agnes-bertrand-02", "texto": "Le hablaste a Agnès de François de la Nérée.", "textoEn": "You told Agnès about François de la Nérée.", "posibleBug": false },
+        { "id": "agnes-bertrand-03", "texto": "Escuchaste atentamente durante todo el trayecto.", "textoEn": "You listened carefully throughout the entire ride.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "pierrot-bataz",
+      "numero": "54",
+      "nombre": "Pierrot Bataz",
+      "imagen": "images/pierrot-bataz.webp",
+      "entradas": [
+        { "id": "pierrot-bataz-01", "texto": "Has conocido a Pierrot.", "textoEn": "You met Pierrot.", "posibleBug": false },
+        { "id": "pierrot-bataz-02", "texto": "Pierrot te dijo que era gay.", "textoEn": "Pierrot told you he was gay.", "posibleBug": false },
+        { "id": "pierrot-bataz-03", "texto": "Pierrot te habló de James.", "textoEn": "Pierrot told you about James.", "posibleBug": false },
+        { "id": "pierrot-bataz-04", "texto": "Pierrot vomitó.", "textoEn": "Pierrot threw up.", "posibleBug": false },
+        { "id": "pierrot-bataz-05", "texto": "Pierrot volvió a vomitar.", "textoEn": "Pierrot threw up again.", "posibleBug": false },
+        { "id": "pierrot-bataz-06", "texto": "Le aconsejaste a Pierrot que hablara con sus colegas.", "textoEn": "You advised Pierrot to talk to his colleagues.", "posibleBug": false },
+        { "id": "pierrot-bataz-07", "texto": "Le aconsejaste a Pierrot que cambiara de profesión.", "textoEn": "You advised Pierrot to change professions.", "posibleBug": false },
+        { "id": "pierrot-bataz-08", "texto": "Le aconsejaste a Pierrot que se fuera.", "textoEn": "You advised Pierrot to leave.", "posibleBug": false },
+        { "id": "pierrot-bataz-09", "texto": "Dejaste a Pierrot en su casa.", "textoEn": "You dropped Pierrot off at his home.", "posibleBug": false },
+        { "id": "pierrot-bataz-10", "texto": "Dejaste a Pierrot con sus compañeros.", "textoEn": "You dropped Pierrot off with his coworkers.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "mireille-popovski",
+      "numero": "55",
+      "nombre": "Mireille Popovski",
+      "imagen": "images/mireille-popovski.webp",
+      "entradas": [
+        { "id": "mireille-popovski-01", "texto": "Ya conoces a Mireille.", "textoEn": "You met Mireille.", "posibleBug": false },
+        { "id": "mireille-popovski-02", "texto": "Te detuviste en el Pont Mirabeau.", "textoEn": "You stopped at the Pont Mirabeau.", "posibleBug": false },
+        { "id": "mireille-popovski-03", "texto": "Recitó un verso de un poema de Apollinaire.", "textoEn": "She recited a line from an Apollinaire poem.", "posibleBug": false },
+        { "id": "mireille-popovski-04", "texto": "Te detuviste en el cementerio de Montparnasse.", "textoEn": "You stopped at Montparnasse Cemetery.", "posibleBug": false },
+        { "id": "mireille-popovski-05", "texto": "Te habló de su marido y de su amante.", "textoEn": "She told you about her husband and her lover.", "posibleBug": false },
+        { "id": "mireille-popovski-06", "texto": "Le hiciste una pregunta a Mireille sobre uno de tus sospechosos.", "textoEn": "You asked Mireille a question about one of your suspects.", "posibleBug": false },
+        { "id": "mireille-popovski-07", "texto": "Llegaste a la estación de tren en el último minuto.", "textoEn": "You made it to the train station at the last minute.", "posibleBug": false },
+        { "id": "mireille-popovski-08", "texto": "Llegaste a la estación de tren con antelación.", "textoEn": "You arrived at the train station early.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "denis-petitjean",
+      "numero": "56",
+      "nombre": "Denis Petitjean",
+      "imagen": "images/denis-petitjean.webp",
+      "entradas": [
+        { "id": "denis-petitjean-01", "texto": "Ya conoces a Denis.", "textoEn": "You met Denis.", "posibleBug": false },
+        { "id": "denis-petitjean-02", "texto": "Denis sabía que lo habías reconocido.", "textoEn": "Denis knew you had recognized him.", "posibleBug": false },
+        { "id": "denis-petitjean-03", "texto": "Le deseaste suerte a Denis.", "textoEn": "You wished Denis luck.", "posibleBug": false },
+        { "id": "denis-petitjean-04", "texto": "Denis intentó explicar por qué no es racista.", "textoEn": "Denis tried to explain why he isn't racist.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "pauline-hoareau",
+      "numero": "57",
+      "nombre": "Pauline Hoareau",
+      "imagen": "images/pauline-hoareau.webp",
+      "entradas": [
+        { "id": "pauline-hoareau-01", "texto": "Ya conoces a Pauline.", "textoEn": "You met Pauline.", "posibleBug": false },
+        { "id": "pauline-hoareau-02", "texto": "Elegiste el romance.", "textoEn": "You chose romance.", "posibleBug": false },
+        { "id": "pauline-hoareau-03", "texto": "Sabías dónde estaba la Isla Reunión.", "textoEn": "You knew where Réunion Island was.", "posibleBug": false },
+        { "id": "pauline-hoareau-04", "texto": "Pauline te pidió que te dieras la vuelta.", "textoEn": "Pauline asked you to turn around.", "posibleBug": false },
+        { "id": "pauline-hoareau-05", "texto": "Le pediste ayuda a Pauline para tu investigación.", "textoEn": "You asked Pauline for help with your investigation.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "janet-cho",
+      "numero": "58",
+      "nombre": "Janet Cho",
+      "imagen": "images/janet-cho.webp",
+      "entradas": [
+        { "id": "janet-cho-01", "texto": "Ya conoces a Janet.", "textoEn": "You met Janet.", "posibleBug": false },
+        { "id": "janet-cho-02", "texto": "Pensaste en el momento en que conociste a Janet.", "textoEn": "You thought about the time you met Janet.", "posibleBug": false },
+        { "id": "janet-cho-03", "texto": "Volviste a ver a Janet.", "textoEn": "You saw Janet again.", "posibleBug": true },
+        { "id": "janet-cho-04", "texto": "Creías haber escuchado toda la historia de Janet.", "textoEn": "You thought you had heard Janet's whole story.", "posibleBug": false },
+        { "id": "janet-cho-05", "texto": "Hyoga... ese nombre me suena...", "textoEn": "Hyoga... that name rings a bell...", "posibleBug": false },
+        { "id": "janet-cho-06", "texto": "Sean... ese nombre me suena...", "textoEn": "Sean... that name rings a bell...", "posibleBug": false },
+        { "id": "janet-cho-07", "texto": "¿Annabelle...?", "textoEn": "Annabelle...?", "posibleBug": false },
+        { "id": "janet-cho-08", "texto": "¿Pauline...?", "textoEn": "Pauline...?", "posibleBug": false },
+        { "id": "janet-cho-09", "texto": "Has encontrado la estación de Janet.", "textoEn": "You found Janet's station.", "posibleBug": true },
+        { "id": "janet-cho-10", "texto": "Janet te dio una pista.", "textoEn": "Janet gave you a clue.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "nina-ishiguro",
+      "numero": "59",
+      "nombre": "Nina Ishiguro",
+      "imagen": "images/nina-ishiguro.webp",
+      "entradas": [
+        { "id": "nina-ishiguro-01", "texto": "Ya conoces a Nina.", "textoEn": "You met Nina.", "posibleBug": false },
+        { "id": "nina-ishiguro-02", "texto": "Dejaste a Nina en paz.", "textoEn": "You left Nina alone.", "posibleBug": false },
+        { "id": "nina-ishiguro-03", "texto": "Nina salió corriendo del taxi.", "textoEn": "Nina ran out of the cab.", "posibleBug": true },
+        { "id": "nina-ishiguro-04", "texto": "Llevaste a Nina de vuelta al restaurante...", "textoEn": "You drove Nina back to the restaurant...", "posibleBug": false },
+        { "id": "nina-ishiguro-05", "texto": "...y ya era demasiado tarde.", "textoEn": "...and it was already too late.", "posibleBug": false },
+        { "id": "nina-ishiguro-06", "texto": "...y llegó a tiempo.", "textoEn": "...and she made it in time.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "pierre-henri-de-prehaut-shaine-patel-marquand",
+      "numero": "60",
+      "nombre": "Pierre-Henri de Préhaut & Shaïne Patel-Marquand",
+      "imagen": "images/pierre-henri-de-prehaut-shaine-patel-marquand.webp",
+      "entradas": [
+        { "id": "pierre-henri-de-prehaut-shaine-patel-marquand-01", "texto": "Ya conoces a Pierre y Shaïne.", "textoEn": "You met Pierre and Shaïne.", "posibleBug": false },
+        { "id": "pierre-henri-de-prehaut-shaine-patel-marquand-02", "texto": "Aceptaste jugar con Pierre y Shaïne.", "textoEn": "You agreed to play with Pierre and Shaïne.", "posibleBug": false },
+        { "id": "pierre-henri-de-prehaut-shaine-patel-marquand-03", "texto": "Te negaste a jugar con Pierre y Shaïne.", "textoEn": "You refused to play with Pierre and Shaïne.", "posibleBug": false },
+        { "id": "pierre-henri-de-prehaut-shaine-patel-marquand-04", "texto": "Dejaste a Xenofex sin palabras.", "textoEn": "You left Xenofex speechless.", "posibleBug": false },
+        { "id": "pierre-henri-de-prehaut-shaine-patel-marquand-05", "texto": "Xenofex te mató.", "textoEn": "Xenofex killed you.", "posibleBug": true },
+        { "id": "pierre-henri-de-prehaut-shaine-patel-marquand-06", "texto": "Pensaste en tu hermano.", "textoEn": "You thought about your brother.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "mathieu-vidal",
+      "numero": "61",
+      "nombre": "Mathieu Vidal",
+      "imagen": "images/mathieu-vidal.webp",
+      "entradas": [
+        { "id": "mathieu-vidal-01", "texto": "Ya conoces a Mathieu.", "textoEn": "You met Mathieu.", "posibleBug": true },
+        { "id": "mathieu-vidal-02", "texto": "Pensaste en el momento en que conociste a Mathieu.", "textoEn": "You thought about the time you met Mathieu.", "posibleBug": false },
+        { "id": "mathieu-vidal-03", "texto": "Mathieu habló de su padre...", "textoEn": "Mathieu talked about his father...", "posibleBug": false },
+        { "id": "mathieu-vidal-04", "texto": "...y sobre su dolor...", "textoEn": "...and about his grief...", "posibleBug": false },
+        { "id": "mathieu-vidal-05", "texto": "...y lo dejaste frente a un bar.", "textoEn": "...and you dropped him off in front of a bar.", "posibleBug": false },
+        { "id": "mathieu-vidal-06", "texto": "...y lo dejaste en su casa.", "textoEn": "...and you dropped him off at his home.", "posibleBug": false },
+        { "id": "mathieu-vidal-07", "texto": "Mathieu habló de su esposa...", "textoEn": "Mathieu talked about his wife...", "posibleBug": false },
+        { "id": "mathieu-vidal-08", "texto": "...y descubriste la verdad.", "textoEn": "...and you found out the truth.", "posibleBug": false },
+        { "id": "mathieu-vidal-09", "texto": "...y desapareció con su bebé.", "textoEn": "...and he disappeared with his baby.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "sonny-talpa",
+      "numero": "62",
+      "nombre": "Sonny Talpa",
+      "imagen": "images/sonny-talpa.webp",
+      "entradas": [
+        { "id": "sonny-talpa-01", "texto": "Ya conoces a Sonny.", "textoEn": "You met Sonny.", "posibleBug": false },
+        { "id": "sonny-talpa-02", "texto": "Sonny piensa que eres un tipo estupendo.", "textoEn": "Sonny thinks you're a great guy.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "antoine-mercador",
+      "numero": "63",
+      "nombre": "Antoine Mercador",
+      "imagen": "images/antoine-mercador.webp",
+      "entradas": [
+        { "id": "antoine-mercador-01", "texto": "Ya conoces a Antoine.", "textoEn": "You met Antoine.", "posibleBug": false },
+        { "id": "antoine-mercador-02", "texto": "Pensaste en el momento en que conociste a Antoine.", "textoEn": "You thought about the time you met Antoine.", "posibleBug": true },
+        { "id": "antoine-mercador-03", "texto": "Antoine ganó la lotería...", "textoEn": "Antoine won the lottery...", "posibleBug": false },
+        { "id": "antoine-mercador-04", "texto": "Antoine ganó 434 millones de euros jugando a la lotería.", "textoEn": "Antoine won 434 million euros playing the lottery.", "posibleBug": false },
+        { "id": "antoine-mercador-05", "texto": "Bueno, ¿acaso está loco?", "textoEn": "Well, is he crazy?", "posibleBug": false },
+        { "id": "antoine-mercador-06", "texto": "¡Madre mía... 434 millones de euros!", "textoEn": "Good grief... 434 million euros!", "posibleBug": false },
+        { "id": "antoine-mercador-07", "texto": "Antoine te ayudó con tu investigación.", "textoEn": "Antoine helped you with your investigation.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "sophie-marc-veterini",
+      "numero": "64",
+      "nombre": "Sophie & Marc Veterini",
+      "imagen": "images/sophie-marc-veterini.webp",
+      "entradas": [
+        { "id": "sophie-marc-veterini-01", "texto": "Ya conoces a Marc y Sophie.", "textoEn": "You met Marc and Sophie.", "posibleBug": false },
+        { "id": "sophie-marc-veterini-02", "texto": "Dejaste a Marc en su casa.", "textoEn": "You dropped Marc off at his home.", "posibleBug": false },
+        { "id": "sophie-marc-veterini-03", "texto": "Dejaste a Sophie en casa.", "textoEn": "You dropped Sophie off at home.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "pierrette-manderas",
+      "numero": "65",
+      "nombre": "Pierrette Manderas",
+      "imagen": "images/pierrette-manderas.webp",
+      "entradas": [
+        { "id": "pierrette-manderas-01", "texto": "Ya conoces a Pierrette.", "textoEn": "You met Pierrette.", "posibleBug": false },
+        { "id": "pierrette-manderas-02", "texto": "Pensaste en el momento en que conociste a Pierrette.", "textoEn": "You thought about the time you met Pierrette.", "posibleBug": true },
+        { "id": "pierrette-manderas-03", "texto": "Ya conocías a 'La Pierre'.", "textoEn": "You already knew 'La Pierre'.", "posibleBug": false },
+        { "id": "pierrette-manderas-04", "texto": "Le dijiste la verdad a Pierrette.", "textoEn": "You told Pierrette the truth.", "posibleBug": false },
+        { "id": "pierrette-manderas-05", "texto": "Le mentiste a Pierrette.", "textoEn": "You lied to Pierrette.", "posibleBug": false },
+        { "id": "pierrette-manderas-06", "texto": "Pierrette te invitó a subir...", "textoEn": "Pierrette invited you upstairs...", "posibleBug": false },
+        { "id": "pierrette-manderas-07", "texto": "...y aceptaste.", "textoEn": "...and you accepted.", "posibleBug": false },
+        { "id": "pierrette-manderas-08", "texto": "...y te negaste.", "textoEn": "...and you refused.", "posibleBug": false },
+        { "id": "pierrette-manderas-09", "texto": "Te sientes mareado.", "textoEn": "You feel dizzy.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "myriam-bardot",
+      "numero": "66",
+      "nombre": "Myriam Bardot",
+      "imagen": "images/myriam-bardot.webp",
+      "entradas": [
+        { "id": "myriam-bardot-01", "texto": "Ya conoces a Myriam.", "textoEn": "You met Myriam.", "posibleBug": false },
+        { "id": "myriam-bardot-02", "texto": "No te acuerdas de Myriam en absoluto.", "textoEn": "You don't remember Myriam at all.", "posibleBug": false },
+        { "id": "myriam-bardot-03", "texto": "Myriam te contó la historia del niño pequeño que fue golpeado...", "textoEn": "Myriam told you the story of the little boy who was beaten...", "posibleBug": false },
+        { "id": "myriam-bardot-04", "texto": "...y fue a la comisaría.", "textoEn": "...and she went to the police station.", "posibleBug": false },
+        { "id": "myriam-bardot-05", "texto": "...y decidió no decir nada.", "textoEn": "...and she decided not to say anything.", "posibleBug": false },
+        { "id": "myriam-bardot-06", "texto": "Myriam te contó que le gustaba el papá...", "textoEn": "Myriam told you she liked the dad...", "posibleBug": false },
+        { "id": "myriam-bardot-07", "texto": "...y tú te involucraste.", "textoEn": "...and you got involved.", "posibleBug": false },
+        { "id": "myriam-bardot-08", "texto": "...y mantuviste la distancia.", "textoEn": "...and you kept your distance.", "posibleBug": false },
+        { "id": "myriam-bardot-09", "texto": "Myriam te contó sobre el chico raro al que cuida...", "textoEn": "Myriam told you about the weird kid she babysits...", "posibleBug": false },
+        { "id": "myriam-bardot-10", "texto": "...y le contaste lo de tu hermano.", "textoEn": "...and you told her about your brother.", "posibleBug": false },
+        { "id": "myriam-bardot-11", "texto": "...y decidiste mentir.", "textoEn": "...and you decided to lie.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "emilia-schoenderefer",
+      "numero": "67",
+      "nombre": "Emilia Schoenderefer",
+      "imagen": "images/emilia-schoenderefer.webp",
+      "entradas": [
+        { "id": "emilia-schoenderefer-01", "texto": "Ya conoces a Emilia.", "textoEn": "You met Emilia.", "posibleBug": false },
+        { "id": "emilia-schoenderefer-02", "texto": "Pensaste en el momento en que conociste a Emilia.", "textoEn": "You thought about the time you met Emilia.", "posibleBug": true },
+        { "id": "emilia-schoenderefer-03", "texto": "Solucionaste el problema de Emilia.", "textoEn": "You fixed Emilia's problem.", "posibleBug": false },
+        { "id": "emilia-schoenderefer-04", "texto": "Dejaste que Emilia se encargara de su problema por sí misma.", "textoEn": "You let Emilia deal with her problem on her own.", "posibleBug": false },
+        { "id": "emilia-schoenderefer-05", "texto": "No mostraste ninguna compasión por Emilia.", "textoEn": "You showed no compassion for Emilia.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "henri-de-tileux",
+      "numero": "68",
+      "nombre": "Henri de Tileux",
+      "imagen": "images/henri-de-tileux.webp",
+      "entradas": [
+        { "id": "henri-de-tileux-01", "texto": "Ya conoces a Henri.", "textoEn": "You met Henri.", "posibleBug": false },
+        { "id": "henri-de-tileux-02", "texto": "Echaste a Henri y a Mouillette de tu taxi.", "textoEn": "You kicked Henri and Mouillette out of your cab.", "posibleBug": false },
+        { "id": "henri-de-tileux-03", "texto": "Lograste que Henri te apreciara.", "textoEn": "You managed to get Henri to like you.", "posibleBug": true }
+      ]
+    },
+    {
+      "slug": "angelique-de-fondaumiere",
+      "numero": "69",
+      "nombre": "Angélique de Fondaumière",
+      "imagen": "images/angelique-de-fondaumiere.webp",
+      "entradas": [
+        { "id": "angelique-de-fondaumiere-01", "texto": "Has conocido a Angélique.", "textoEn": "You met Angélique.", "posibleBug": false },
+        { "id": "angelique-de-fondaumiere-02", "texto": "Ya has escuchado todas sus historias.", "textoEn": "You've heard all of her stories.", "posibleBug": false },
+        { "id": "angelique-de-fondaumiere-03", "texto": "¡UN HÁMSTER EN TU CULO!", "textoEn": "A HAMSTER IN YOUR ASS!", "posibleBug": false },
+        { "id": "angelique-de-fondaumiere-04", "texto": "¡FELCHES!", "textoEn": "FELCHES!", "posibleBug": false },
+        { "id": "angelique-de-fondaumiere-05", "texto": "¡UNA CECA LLENA DE ORINA!", "textoEn": "A MINT FULL OF PISS!", "posibleBug": false },
+        { "id": "angelique-de-fondaumiere-06", "texto": "¡FALO PODRIDO!", "textoEn": "ROTTEN PHALLUS!", "posibleBug": true }
+      ]
+    },
+    {
+      "slug": "santa",
+      "numero": "70",
+      "nombre": "Santa",
+      "imagen": "images/santa.webp",
+      "entradas": [
+        { "id": "santa-01", "texto": "Has conocido a Santa.", "textoEn": "You met Santa.", "posibleBug": false },
+        { "id": "santa-02", "texto": "Pensaste en el momento en que conociste a Santa.", "textoEn": "You thought about the time you met Santa.", "posibleBug": false },
+        { "id": "santa-03", "texto": "Santa habló de tu hermano.", "textoEn": "Santa talked about your brother.", "posibleBug": false },
+        { "id": "santa-04", "texto": "¡Encontraste el trineo de Santa!", "textoEn": "You found Santa's sleigh!", "posibleBug": false },
+        { "id": "santa-05", "texto": "No encontraste el trineo de Santa.", "textoEn": "You didn't find Santa's sleigh.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "pasajero-71",
+      "numero": "71",
+      "nombre": "???",
+      "imagen": "images/pasajero-71.webp",
+      "entradas": [
+        { "id": "pasajero-71-01", "texto": "Ya conoces a Houssine.", "textoEn": "You met Houssine.", "posibleBug": false },
+        { "id": "pasajero-71-02", "texto": "Pensaste en el momento en que conociste a Houssine.", "textoEn": "You thought about the time you met Houssine.", "posibleBug": true },
+        { "id": "pasajero-71-03", "texto": "¿El Ángel de la Muerte?", "textoEn": "The Angel of Death?", "posibleBug": false },
+        { "id": "pasajero-71-04", "texto": "¿El Hombre de Arena?", "textoEn": "The Sandman?", "posibleBug": false },
+        { "id": "pasajero-71-05", "texto": "¿El juez?", "textoEn": "The Judge?", "posibleBug": false },
+        { "id": "pasajero-71-06", "texto": "¿El diablo?", "textoEn": "The Devil?", "posibleBug": false },
+        { "id": "pasajero-71-07", "texto": "¿El autobús?", "textoEn": "The bus?", "posibleBug": false },
+        { "id": "pasajero-71-08", "texto": "¿Julia?", "textoEn": "Julia?", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "gilda-berger",
+      "numero": "72",
+      "nombre": "Gilda Berger",
+      "imagen": "images/gilda-berger.webp",
+      "entradas": [
+        { "id": "gilda-berger-01", "texto": "Ya conoces a Gilda.", "textoEn": "You met Gilda.", "posibleBug": false },
+        { "id": "gilda-berger-02", "texto": "Has conocido a Jesucristo.", "textoEn": "You met Jesus Christ.", "posibleBug": false },
+        { "id": "gilda-berger-03", "texto": "Gilda te habló de la Ciudad de Dios.", "textoEn": "Gilda told you about the City of God.", "posibleBug": false },
+        { "id": "gilda-berger-04", "texto": "Cada uno tiene su propia visión...", "textoEn": "Everyone has their own vision...", "posibleBug": true }
+      ]
+    },
+    {
+      "slug": "alexandre-leclerc",
+      "numero": "73",
+      "nombre": "Alexandre Leclerc",
+      "imagen": "images/alexandre-leclerc.webp",
+      "entradas": [
+        { "id": "alexandre-leclerc-01", "texto": "Ya conoces a Alexandre.", "textoEn": "You met Alexandre.", "posibleBug": false },
+        { "id": "alexandre-leclerc-02", "texto": "Pensaste en el momento en que conociste a Alexandre.", "textoEn": "You thought about the time you met Alexandre.", "posibleBug": true },
+        { "id": "alexandre-leclerc-03", "texto": "Le diste calor a Alexandre.", "textoEn": "You warmed Alexandre up.", "posibleBug": false },
+        { "id": "alexandre-leclerc-04", "texto": "Alexandre te habló de Dan.", "textoEn": "Alexandre told you about Dan.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "boss",
+      "numero": "74",
+      "nombre": "Boss",
+      "imagen": "images/boss.webp",
+      "entradas": [
+        { "id": "boss-01", "texto": "Viste a tu jefe.", "textoEn": "You saw your boss.", "posibleBug": false },
+        { "id": "boss-02", "texto": "No le dijiste nada a tu jefe.", "textoEn": "You didn't say anything to your boss.", "posibleBug": false },
+        { "id": "boss-03", "texto": "Escuchaste las explicaciones de tu jefe.", "textoEn": "You listened to your boss's explanations.", "posibleBug": false },
+        { "id": "boss-04", "texto": "Te negaste a escuchar las explicaciones de tu jefe.", "textoEn": "You refused to listen to your boss's explanations.", "posibleBug": false },
+        { "id": "boss-05", "texto": "Tu jefe te ha dado una advertencia.", "textoEn": "Your boss gave you a warning.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "lieutenant-ninon-busset",
+      "numero": "75",
+      "nombre": "Lieutenant Ninon Busset",
+      "imagen": "images/lieutenant-ninon-busset.webp",
+      "entradas": [
+        { "id": "lieutenant-ninon-busset-01", "texto": "Has conocido a la teniente Busset.", "textoEn": "You met Lieutenant Busset.", "posibleBug": false },
+        { "id": "lieutenant-ninon-busset-02", "texto": "No contestaste el teléfono cuando Busset llamó.", "textoEn": "You didn't answer the phone when Busset called.", "posibleBug": false },
+        { "id": "lieutenant-ninon-busset-03", "texto": "La primera vez que se vieron, no dijiste nada.", "textoEn": "The first time you met, you didn't say anything.", "posibleBug": false },
+        { "id": "lieutenant-ninon-busset-04", "texto": "'Maldita perra.'", "textoEn": "'♥♥♥♥♥♥♥ ♥♥♥♥♥.'", "posibleBug": false },
+        { "id": "lieutenant-ninon-busset-05", "texto": "Le informaste a Busset que el juez te había hablado de ella.", "textoEn": "You informed Busset that the judge had told you about her.", "posibleBug": false },
+        { "id": "lieutenant-ninon-busset-06", "texto": "'Sois todos unos cerdos.'", "textoEn": "'You're all pigs.'", "posibleBug": false },
+        { "id": "lieutenant-ninon-busset-07", "texto": "Busset te llamó Gandhi.", "textoEn": "Busset called you Gandhi.", "posibleBug": false },
+        { "id": "lieutenant-ninon-busset-08", "texto": "'Vete a la mierda.'", "textoEn": "'Go to hell.'", "posibleBug": false },
+        { "id": "lieutenant-ninon-busset-09", "texto": "No respondiste cuando Busset te provocó.", "textoEn": "You didn't answer when Busset provoked you.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "ada-lv426",
+      "numero": "76",
+      "nombre": "Ada LV426",
+      "imagen": "images/ada-lv426.webp",
+      "entradas": [
+        { "id": "ada-lv426-01", "texto": "Ya conoces a Ada.", "textoEn": "You met Ada.", "posibleBug": false },
+        { "id": "ada-lv426-02", "texto": "Tuviste una discusión con Ada.", "textoEn": "You had an argument with Ada.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "milo-reacher",
+      "numero": "77",
+      "nombre": "Milo Reacher",
+      "imagen": "images/milo-reacher.webp",
+      "entradas": [
+        { "id": "milo-reacher-01", "texto": "Ya conoces a Milo.", "textoEn": "You met Milo.", "posibleBug": false },
+        { "id": "milo-reacher-02", "texto": "Milo te habló de Cuba.", "textoEn": "Milo told you about Cuba.", "posibleBug": false },
+        { "id": "milo-reacher-03", "texto": "Milo te habló de África.", "textoEn": "Milo told you about Africa.", "posibleBug": false },
+        { "id": "milo-reacher-04", "texto": "Milo te habló de Polonia.", "textoEn": "Milo told you about Poland.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "chantal-lemonnier",
+      "numero": "78",
+      "nombre": "Chantal Lemonnier",
+      "imagen": "images/chantal-lemonnier.webp",
+      "entradas": [
+        { "id": "chantal-lemonnier-01", "texto": "Ya conoces a Chantal.", "textoEn": "You met Chantal.", "posibleBug": false },
+        { "id": "chantal-lemonnier-02", "texto": "Adivinaste que era el trabajo de Chantal.", "textoEn": "You guessed it was Chantal's work.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "amira-feghoul",
+      "numero": "79",
+      "nombre": "Amira Feghoul",
+      "imagen": "images/amira-feghoul.webp",
+      "entradas": [
+        { "id": "amira-feghoul-01", "texto": "Ya conoces a Amira.", "textoEn": "You met Amira.", "posibleBug": false },
+        { "id": "amira-feghoul-02", "texto": "Amira salió del taxi enfadada.", "textoEn": "Amira left the cab angry.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "lola-hopkins",
+      "numero": "80",
+      "nombre": "Lola Hopkins",
+      "imagen": "images/lola-hopkins.webp",
+      "entradas": [
+        { "id": "lola-hopkins-01", "texto": "Ya conoces a Lola.", "textoEn": "You met Lola.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "myrtille-thevenou",
+      "numero": "81",
+      "nombre": "Myrtille Thevenou",
+      "imagen": "images/myrtille-thevenou.webp",
+      "entradas": [
+        { "id": "myrtille-thevenou-01", "texto": "Ya conoces a Myrtille.", "textoEn": "You met Myrtille.", "posibleBug": false },
+        { "id": "myrtille-thevenou-02", "texto": "Un secreto.", "textoEn": "A secret.", "posibleBug": false },
+        { "id": "myrtille-thevenou-03", "texto": "Vacío.", "textoEn": "Emptiness.", "posibleBug": false },
+        { "id": "myrtille-thevenou-04", "texto": "Un agujero.", "textoEn": "A hole.", "posibleBug": false },
+        { "id": "myrtille-thevenou-05", "texto": "El horizonte.", "textoEn": "The horizon.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "xavier-turcev",
+      "numero": "82",
+      "nombre": "Xavier Turcev",
+      "imagen": "images/xavier-turcev.webp",
+      "entradas": [
+        { "id": "xavier-turcev-01", "texto": "Ya conoces a Xavier.", "textoEn": "You met Xavier.", "posibleBug": false },
+        { "id": "xavier-turcev-02", "texto": "Te has reencontrado con Xavier.", "textoEn": "You met Xavier again.", "posibleBug": false },
+        { "id": "xavier-turcev-03", "texto": "Ayudaste a Xavier.", "textoEn": "You helped Xavier.", "posibleBug": false },
+        { "id": "xavier-turcev-04", "texto": "Tuviste un accidente.", "textoEn": "You had an accident.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "roksana-krilova",
+      "numero": "83",
+      "nombre": "Roksana Krilova",
+      "imagen": "images/roksana-krilova.webp",
+      "entradas": [
+        { "id": "roksana-krilova-01", "texto": "Has conocido a Roksana.", "textoEn": "You met Roksana.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "alph",
+      "numero": "84",
+      "nombre": "Alph",
+      "imagen": "images/alph.webp",
+      "entradas": [
+        { "id": "alph-01", "texto": "Ya conoces a Alph.", "textoEn": "You met Alph.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "nathalie-pingeot",
+      "numero": "85",
+      "nombre": "Nathalie Pingeot",
+      "imagen": "images/nathalie-pingeot.webp",
+      "entradas": [
+        { "id": "nathalie-pingeot-01", "texto": "Nathalie era tu taxista.", "textoEn": "Nathalie was your cab driver.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "jim-m",
+      "numero": "86",
+      "nombre": "Jim M.",
+      "imagen": "images/jim-m.webp",
+      "entradas": [
+        { "id": "jim-m-01", "texto": "Ya conoces a Jim.", "textoEn": "You met Jim.", "posibleBug": true },
+        { "id": "jim-m-02", "texto": "Cenaste con Jim.", "textoEn": "You had dinner with Jim.", "posibleBug": false },
+        { "id": "jim-m-03", "texto": "¿Has sido... atacado por Jim?", "textoEn": "Were you... attacked by Jim?", "posibleBug": true },
+        { "id": "jim-m-04", "texto": "Jim escapó.", "textoEn": "Jim escaped.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "melchior-de-rochas",
+      "numero": "87",
+      "nombre": "Melchior de Rochas",
+      "imagen": "images/melchior-de-rochas.webp",
+      "entradas": [
+        { "id": "melchior-de-rochas-01", "texto": "Has conocido a Melchior.", "textoEn": "You met Melchior.", "posibleBug": false },
+        { "id": "melchior-de-rochas-02", "texto": "Te has encontrado de nuevo con Melchior.", "textoEn": "You met Melchior again.", "posibleBug": false },
+        { "id": "melchior-de-rochas-03", "texto": "Espiaste la vida de otra persona.", "textoEn": "You spied on someone else's life.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "berenice-fabre",
+      "numero": "88",
+      "nombre": "Bérénice Fabre",
+      "imagen": "images/berenice-fabre.webp",
+      "entradas": [
+        { "id": "berenice-fabre-01", "texto": "Ya conoces a Bérénice.", "textoEn": "You met Bérénice.", "posibleBug": false }
+      ]
+    },
+    {
+      "slug": "nadia-boulanger-yves-kilar",
+      "numero": "89",
+      "nombre": "Nadia Boulanger & Yves Kilar",
+      "imagen": "images/nadia-boulanger-yves-kilar.webp",
+      "entradas": [
+        { "id": "nadia-boulanger-yves-kilar-01", "texto": "Ya conoces a Nadia e Yves.", "textoEn": "You met Nadia and Yves.", "posibleBug": false }
+      ]
+    }
+  ]
+}
